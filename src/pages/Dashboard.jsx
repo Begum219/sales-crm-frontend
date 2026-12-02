@@ -116,7 +116,7 @@ function Dashboard() {
               Genel Bakış
             </Typography>
             <Grid container spacing={3}>
-              <Grid item xs={12} sm={6} md={4}>
+              <Grid size={{ xs: 12, sm: 6, md: 4 }}>
                 <StatCard
                   label="Müşteri Adayı"
                   value={stats.leadsTotal}
@@ -132,7 +132,7 @@ function Dashboard() {
                   color="#1E3A5F"
                 />
               </Grid>
-              <Grid item xs={12} sm={6} md={4}>
+              <Grid size={{ xs: 12, sm: 6, md: 4 }}>
                 <StatCard
                   label="Açık Fırsat"
                   value={stats.dealsOpen}
@@ -140,7 +140,7 @@ function Dashboard() {
                   color="#E9A23B"
                 />
               </Grid>
-              <Grid item xs={12} sm={6} md={4}>
+              <Grid size={{ xs: 12, sm: 6, md: 4 }}>
                 <StatCard
                   label="Kazanılan Fırsat"
                   value={stats.dealsWon}
@@ -148,7 +148,7 @@ function Dashboard() {
                   color="#2E7D32"
                 />
               </Grid>
-              <Grid item xs={12} sm={6} md={4}>
+              <Grid size={{ xs: 12, sm: 6, md: 4 }}>
                 <StatCard
                   label="Bekleyen Teklif"
                   value={stats.offersPending}
@@ -156,7 +156,7 @@ function Dashboard() {
                   color="#8E24AA"
                 />
               </Grid>
-              <Grid item xs={12} sm={6} md={4}>
+              <Grid size={{ xs: 12, sm: 6, md: 4 }}>
                 <StatCard
                   label="Toplam Kazanılan (₺)"
                   value={stats.totalWonValue.toLocaleString('tr-TR')}
