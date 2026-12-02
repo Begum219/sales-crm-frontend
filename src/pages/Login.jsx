@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link as RouterLink } from 'react-router-dom';
 import {
   Container,
   Box,
@@ -8,6 +8,7 @@ import {
   Button,
   Typography,
   Alert,
+  Link as MuiLink,
 } from '@mui/material';
 import { useAuth } from '../context/useAuth';
 
@@ -92,6 +93,13 @@ function Login() {
             >
               {loading ? 'Giriş yapılıyor...' : 'Giriş Yap'}
             </Button>
+
+            <Typography variant="body2" align="center" sx={{ mt: 2 }}>
+              Hesabın yok mu?{' '}
+              <MuiLink component={RouterLink} to="/register">
+                Kayıt ol
+              </MuiLink>
+            </Typography>
           </Box>
         </Paper>
       </Box>
